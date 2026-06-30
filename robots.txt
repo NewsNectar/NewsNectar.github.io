@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https:////NewsNectar.github.io//sitemap.xml
